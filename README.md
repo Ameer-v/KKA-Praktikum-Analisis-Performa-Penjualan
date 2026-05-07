@@ -132,12 +132,12 @@ Kedua kategori ini secara konsisten berada di bawah Electronics dan Books. Perti
 ## 📁 Struktur File
 
 ```Analisis Penjualan
+├── README.md                   ← Laporan ini
 ├── analisis_penjualan.ipynb    ← Notebook analisis lengkap
 ├── data_penjualan.csv          ← Dataset mentah (150 transaksi)
 ├── fig1_bar_heatmap.png        ← Visualisasi kategori & korelasi
 ├── fig2_monthly_trend.png      ← Tren penjualan bulanan
-├── fig3_rfm_segments.png       ← Distribusi segmen pelanggan RFM
-└── README.md                   ← Laporan ini
+└── fig3_rfm_segments.png       ← Distribusi segmen pelanggan RFM
 ```
 
 ---
